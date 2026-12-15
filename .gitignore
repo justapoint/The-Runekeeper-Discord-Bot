@@ -1,0 +1,24 @@
+# Python rebuilds these from the source the next time the bot starts.
+__pycache__/
+*.py[cod]
+
+# The libraries live here after pip install. requirements.txt is the list to share.
+.venv/
+venv/
+env/
+
+# The token, database password, and ids. .env.example stays, so people can see the names.
+.env
+.env.*
+!.env.example
+
+# Files the bot writes on this machine while it runs.
+telegram_notifications_state.json
+logs/
+*.log
+
+# Editor and system files.
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

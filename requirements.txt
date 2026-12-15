@@ -1,0 +1,11 @@
+# This is the list pip reads with pip install -r requirements.txt, because a fresh machine cannot import the bot until the same libraries are installed.
+
+discord.py
+aiohttp
+aiomysql
+cryptography
+certifi
+Pillow
+easy_pil
+pymorphy3
+pymorphy3-dicts-ru
